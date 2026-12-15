@@ -38,6 +38,7 @@ parts:
     - file: release-jupytext/3-ArbresCouvrants/3-Kruskal.md
     - file: release-jupytext/3-ArbresCouvrants/4-Prim.md
     - file: release-jupytext/3-ArbresCouvrants/5-UnionFind.md 
+    - file: release-jupytext/3-ArbresCouvrants/6-Labyrinthe.md 
     - file: release-jupytext/3-ArbresCouvrants/Rapport.md 
 
     
