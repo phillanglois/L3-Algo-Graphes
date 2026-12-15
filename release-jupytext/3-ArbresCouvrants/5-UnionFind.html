@@ -66,7 +66,7 @@
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
-    <link rel="next" title="7. Mini rapport de TP" href="Rapport.html" />
+    <link rel="next" title="7. (OPTIONNEL) Problème 3 : Construction d’un labyrinthe" href="6-Labyrinthe.html" />
     <link rel="prev" title="5. Étude de l’algorithme de Prim" href="4-Prim.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -251,7 +251,8 @@
 <li class="toctree-l1"><a class="reference internal" href="3-Kruskal.html">4. Étude de l’algorithme de Kruskal</a></li>
 <li class="toctree-l1"><a class="reference internal" href="4-Prim.html">5. Étude de l’algorithme de Prim</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">6. Stucture de données Union-Find</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Rapport.html">7. Mini rapport de TP</a></li>
+<li class="toctree-l1"><a class="reference internal" href="6-Labyrinthe.html">7. (OPTIONNEL) Problème 3 : Construction d’un labyrinthe</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Rapport.html">8. Mini rapport de TP</a></li>
 </ul>
 
     </div>
@@ -461,7 +462,6 @@
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sd-union-find">6.1. SD Union-Find</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#optionnel-application-construction-d-un-labyrinthe">6.2. OPTIONNEL Application : Construction d’un labyrinthe</a></li>
 </ul>
             </nav>
         </div>
@@ -553,58 +553,6 @@ calculer l’arbre couvrant de poids minimum d’un graphe.</p></li>
 </ol>
 </div>
 </section>
-<section id="optionnel-application-construction-d-un-labyrinthe">
-<h2><span class="section-number">6.2. </span>OPTIONNEL Application : Construction d’un labyrinthe<a class="headerlink" href="#optionnel-application-construction-d-un-labyrinthe" title="Link to this heading">#</a></h2>
-<div class="admonition-mini-projet admonition">
-<p class="admonition-title">Mini-projet</p>
-<p>En partant du graphe grille <span class="math notranslate nohighlight">\(m*n\)</span>, construire un labyrinthe parfait à
-l’aide d’un arbre couvrant. On pourra faire un affichage ASCII comme
-ci-dessous.</p>
-</div>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
-|   |   |           |   |       |                   |       |   |               |
-+   +   +---+   +   +   +   +   +---+   +---+   +---+---+   +   +   +   +---+   +
-|       |   |   |   |       |   |       |               |       |   |   |   |   |
-+   +---+   +   +---+   +---+   +---+---+---+   +---+   +   +   +---+   +   +   +
-|   |           |           |   |       |       |   |   |   |           |       |
-+   +   +---+   +   +---+   +---+   +---+---+   +   +---+---+---+   +---+   +---+
-|           |   |       |   |                   |   |   |   |   |   |           |
-+   +   +---+   +---+   +---+   +   +---+---+---+   +   +   +   +---+   +---+   +
-|   |       |           |       |           |               |   |   |   |   |   |
-+---+---+---+---+---+   +---+   +---+---+---+   +---+---+   +   +   +   +   +   +
-|                           |                           |   |               |   |
-+---+   +---+---+   +   +---+---+   +---+   +---+---+---+   +   +---+---+---+---+
-|       |       |   |   |   |           |           |       |           |       |
-+---+---+   +---+   +   +   +   +---+---+   +---+---+---+   +   +---+   +---+   +
-|           |       |   |   |   |           |                       |       |   |
-+   +---+   +---+   +---+   +---+---+---+---+---+   +---+---+   +---+---+   +   +
-|   |   |       |   |   |   |   |   |               |   |       |   |           |
-+   +   +   +---+   +   +   +   +   +---+---+   +---+   +---+---+   +   +---+   +
-|   |               |           |       |   |                       |       |   |
-+   +---+---+   +   +---+   +---+   +---+   +   +---+---+   +---+---+---+   +---+
-|   |           |   |           |                   |           |       |   |   |
-+---+---+   +---+   +---+   +---+---+---+---+---+---+   +---+   +   +---+---+   +
-|       |   |                   |   |   |   |           |               |   |   |
-+---+   +   +---+   +   +   +---+   +   +   +   +---+   +---+   +   +---+   +   +
-|           |       |   |       |               |   |   |   |   |               |
-+---+   +   +   +---+   +   +   +   +---+---+---+   +   +   +---+---+---+---+---+
-|   |   |   |   |       |   |               |   |   |       |   |       |       |
-+   +   +---+   +---+   +---+   +   +---+---+   +   +   +   +   +---+   +   +---+
-|           |       |   |       |       |               |       |   |   |   |   |
-+---+   +---+---+---+---+---+   +---+   +   +   +---+   +---+   +   +   +   +   +
-|       |   |           |           |   |   |       |       |       |           |
-+   +---+   +---+   +---+---+---+---+---+---+   +---+---+   +---+   +   +---+---+
-|   |       |               |                   |           |   |       |   |   |
-+---+---+   +   +---+   +   +   +---+   +   +---+   +---+   +   +---+   +   +   +
-|           |   |   |   |           |   |   |           |       |       |       |
-+---+---+   +   +   +   +---+   +   +---+   +---+---+---+   +---+   +---+   +   +
-|   |           |       |   |   |       |           |           |           |   |
-+   +---+   +---+---+   +   +---+   +---+   +---+---+   +   +   +   +---+   +---+
-|               |               |       |       |       |   |   |   |           |
-+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
-</pre></div>
-</div>
-</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -647,11 +595,11 @@ ci-dessous.</p>
       </div>
     </a>
     <a class="right-next"
-       href="Rapport.html"
+       href="6-Labyrinthe.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title"><span class="section-number">7. </span>Mini rapport de TP</p>
+        <p class="prev-next-title"><span class="section-number">7. </span>(OPTIONNEL) Problème 3 : Construction d’un labyrinthe</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -674,7 +622,6 @@ ci-dessous.</p>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sd-union-find">6.1. SD Union-Find</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#optionnel-application-construction-d-un-labyrinthe">6.2. OPTIONNEL Application : Construction d’un labyrinthe</a></li>
 </ul>
   </nav></div>
 
