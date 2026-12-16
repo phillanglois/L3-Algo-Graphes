@@ -12,7 +12,7 @@ kernelspec:
 
 +++ {"deletable": false, "editable": false}
 
-## (OPTIONNEL) Problème 3 : Construction d'un labyrinthe
+## Problème 3 : Construction d'un labyrinthe
 
 :::{admonition} Mini-projet
 
