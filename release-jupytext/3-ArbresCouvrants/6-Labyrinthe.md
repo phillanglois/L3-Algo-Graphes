@@ -14,6 +14,8 @@ kernelspec:
 
 ## Problème 3 : Construction d'un labyrinthe
 
+**Indication.** La page Wikipedia sur les [labyrinthes](https://fr.wikipedia.org/wiki/Modé9lisation_mathématique_d'un_labyrinthe) est utile.
+
 :::{admonition} Mini-projet
 
 En partant du graphe grille $m*n$, construire un labyrinthe parfait à
@@ -21,6 +23,7 @@ l'aide d'un arbre couvrant. On pourra faire un affichage ASCII comme
 ci-dessous.
 
 :::
+
 
     +---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
     |   |   |           |   |       |                   |       |   |               |
