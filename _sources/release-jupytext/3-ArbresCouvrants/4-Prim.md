@@ -60,16 +60,24 @@ Avec ces notations, la propriété de la coupe s'écrit :
 
 Voilà deux graphes auxquels vous allez appliquer _à la main_ l'algorithme de Prim.
 
-    :::::{grid} 2 2 2 2
-    ::::{grid-item}
-    :::{image} media/arb-001.jpg
-    :::
-    ::::
-    ::::{grid-item}
-    :::{image} media/arb-002.jpg
-    :::
-    ::::
-    :::::
++++ {"deletable": false, "editable": false}
+
+::::{grid} 2 2 2 2
+:::{grid-item}
+```{image} media/arb-001.jpg
+:alt: Description de l'image 1
+:width: 100%
+```
+:::
+:::{grid-item}
+```{image} media/arb-002.jpg
+:alt: Description de l'image 2
+:width: 100%
+```
+:::
+::::
+
++++ {"deletable": false, "editable": false}
 
 1. Quelle est la taille de l'arbre couvrant à construire ?
 
@@ -101,3 +109,7 @@ $O((m + n)\log(n))$,
 où $m$ est le nombre d'arêtes et $n$ le nombre de sommets du graphe.
 
 Avec des vecteurs (ou des listes) et une matrice d'adjacence, la complexité devient quadratique en $n$.
+
+```{code-cell} ipython3
+
+```
